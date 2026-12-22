@@ -12,6 +12,7 @@ int main()
         for(col=1; col<=n-row; col=col+1)
         {
             cout<<"  ";
+            
         }
         // char print
         for(col=1; col<=row; col=col+1)
@@ -19,7 +20,7 @@ int main()
                 char name = 'A'+col-1;
                 cout<<name<<" ";
         }
-        
+
         cout<<endl;
     }
 };
