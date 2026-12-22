@@ -10,6 +10,7 @@
         cout<<row<<" ";
     }
     cout<<endl;
+    
   }
   
 }

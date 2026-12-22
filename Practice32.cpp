@@ -6,4 +6,5 @@
     cout<<"Enter the number: ";
     cin>>n;
     cout<<(n*(n+1))/2;
+    
 }

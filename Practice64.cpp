@@ -19,6 +19,7 @@ int main()
                 char name = 'A'+col-1;
                 cout<<name<<" ";
         }
+        
         cout<<endl;
     }
 };

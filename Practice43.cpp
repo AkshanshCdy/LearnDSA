@@ -11,5 +11,6 @@
     cout<<col<<" ";
    }
    cout<<endl;
+   
  } 
 }

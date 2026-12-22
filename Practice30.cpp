@@ -12,5 +12,6 @@
     {
         num=num*n;
     }
+    
     cout<<num; 
 }

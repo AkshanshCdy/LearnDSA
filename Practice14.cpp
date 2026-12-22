@@ -3,6 +3,7 @@
  int main()
 {
     int number;
+    
     cout<<"Enter your first Number: ";
     cin>>number;
 

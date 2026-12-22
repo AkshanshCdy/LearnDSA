@@ -20,5 +20,6 @@
        else if(num==7)
     cout<<"Sun";
     else
+    
     cout<<"Enter valid day";
 }

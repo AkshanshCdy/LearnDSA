@@ -12,6 +12,7 @@
     cout<<name+col-1<<" ";
    }
    cout<<endl;
+   
  } 
 }
 

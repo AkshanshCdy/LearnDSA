@@ -11,5 +11,6 @@ for(col=1; col<=5; col=col+1)
    cout<<(row-1)*5+col<<" ";
 }
 cout<<endl;
+
 }
 }

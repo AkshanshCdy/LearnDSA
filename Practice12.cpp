@@ -9,4 +9,5 @@ if(marks>33)
     cout<<"PASS";
      else 
     cout<<"FAIL";
+    
 }

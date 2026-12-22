@@ -16,6 +16,7 @@ int main()
         {
             cout<<name<<" ";
         }
+        
         cout<<endl;
     }
 };

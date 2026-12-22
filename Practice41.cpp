@@ -10,5 +10,6 @@
             cout<<col*col<<" ";
         }
         cout<<endl;
+        
     }
 }

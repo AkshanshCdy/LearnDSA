@@ -11,5 +11,6 @@ for(col=1; col<=5; col=col+1){
     count=count+1;
 }
 cout<<endl;
+
 }
 }

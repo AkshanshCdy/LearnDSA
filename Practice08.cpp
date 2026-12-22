@@ -6,6 +6,7 @@ int main()
 // cout<<f;
 // double d = 3.121;
 // cout<<d;
+
 bool b = 0;
 cout<<b;
 };

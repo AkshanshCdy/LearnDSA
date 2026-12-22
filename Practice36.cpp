@@ -9,6 +9,7 @@
         {
             cout<<"* ";
         }
+        
         cout<<endl;
     }
 }

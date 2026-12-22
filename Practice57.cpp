@@ -12,7 +12,6 @@ int main()
         {
             cout<<" ";
         }
-
             for(col=1; col<=row; col=col+1)
             {
                 cout<<"*";

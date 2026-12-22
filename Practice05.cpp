@@ -6,5 +6,4 @@ int main()
 int a;
 a = 10; // variable define
 cout<<"a";
-
 };

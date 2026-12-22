@@ -9,5 +9,6 @@
             cout<<col<<" ";
         }
         cout<<endl;
+        
      }
 }

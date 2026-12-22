@@ -14,5 +14,6 @@ cout<<"Vowel";
 else if(c=='u')
 cout<<"Vowel";
 else
+
 cout<<"consonant";
 }
