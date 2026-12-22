@@ -4,6 +4,4 @@ int main()
 {
 char c = 'a';
 cout<<'a';
-
-
 };
